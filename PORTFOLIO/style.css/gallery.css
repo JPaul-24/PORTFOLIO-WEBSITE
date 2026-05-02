@@ -1,0 +1,96 @@
+.gallery-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #00bcd4;
+}
+
+.section-title p {
+    color: gray;
+}
+
+/* 3 sa taas, 3 sa baba */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery-card h3 {
+    color: #00bcd4;
+    margin: 10px 0 5px;
+}
+
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 25px;
+    background: transparent;
+    border: 1px solid transparent;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #00bcd4;
+    color: #fff;
+    border: 1px solid #00bcd4;
+    transform: scale(1.05);
+}
+
+nav a:active {
+    transform: scale(0.95);
+}
+.gallery-card p {
+    color: gray;
+    padding-bottom: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

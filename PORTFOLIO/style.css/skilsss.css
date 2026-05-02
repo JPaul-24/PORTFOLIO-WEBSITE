@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.skills-section {
+    padding: 50px;
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skills-container {
+    margin-bottom: 30px;
+}
+
+.skill {
+    margin: 15px 0;
+}
+
+.skill p {
+    margin-bottom: 5px;
+}
+
+
+.skill-bar {
+    width: 100%;
+    background: #1e293b;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-level {
+    height: 10px;
+    border-radius: 20px;
+    animation: load 2s ease-in-out;
+}
+
+
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    padding: 10px 15px;
+    display: inline-block;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #00bcd4;
+}
+
+.html { width: 90%; background: #f97316; }
+.css { width: 85%; background: #3b82f6; }
+.js { width: 35%; background: #facc15; }
+.php { width: 30%; background: #a855f7; }
+
+.communication { width: 80%; background: #22c55e; }
+.teamwork { width: 65%; background: #06b6d4; }
+.problem { width: 50%; background: #f59e0b; }
+.time { width: 35%; background: #ef4444; }
+
+
+
+@keyframes load {
+    from { width: 0; }
+}
+
+
+.soft-skills {
+    list-style: none;
+    padding: 0;
+}
+
+.soft-skills li {
+    background: #1e293b;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+            
+            
